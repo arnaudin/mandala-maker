@@ -1,0 +1,159 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  :root {
+    --bg: var(--figma-color-bg, #ffffff);
+    --fg: var(--figma-color-text, #1e1e1e);
+    --muted: var(--figma-color-text-secondary, #777);
+    --border: var(--figma-color-border, #e0e0e0);
+    --accent: var(--figma-color-bg-brand, #0d99ff);
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    font: 11px/1.4 Inter, 'Helvetica Neue', sans-serif;
+    color: var(--fg);
+    background: var(--bg);
+    padding: 12px 12px 0;
+    user-select: none;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  #preview {
+    width: 100%;
+    aspect-ratio: 1;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    background: #fff;
+    margin-bottom: 10px;
+  }
+  #preview svg { width: 100%; height: 100%; display: block; }
+  .row { display: flex; gap: 8px; align-items: center; margin-bottom: 8px; }
+  .row label { flex: 0 0 78px; color: var(--muted); }
+  .row input[type='range'] { flex: 1; }
+  .row select, .row input[type='number'] {
+    flex: 1; padding: 3px 6px; border: 1px solid var(--border);
+    border-radius: 4px; background: var(--bg); color: var(--fg); font: inherit;
+  }
+  .val { flex: 0 0 28px; text-align: right; color: var(--muted); }
+  .seg { display: flex; flex: 1; border: 1px solid var(--border); border-radius: 5px; overflow: hidden; }
+  .seg button {
+    flex: 1; padding: 4px 0; border: 0; background: transparent;
+    color: var(--fg); font: inherit; cursor: pointer;
+  }
+  .seg button.on { background: var(--accent); color: #fff; }
+  #themes { display: flex; gap: 6px; flex: 1; flex-wrap: wrap; }
+  .swatch {
+    width: 34px; height: 22px; border-radius: 4px; cursor: pointer;
+    border: 2px solid transparent; display: flex; overflow: hidden;
+  }
+  .swatch.on { border-color: var(--accent); }
+  .swatch i { flex: 1; }
+  #ringChips { display: flex; gap: 4px; flex-wrap: wrap; flex: 1; }
+  .chip {
+    display: inline-flex; border: 1px solid var(--border); border-radius: 4px;
+    overflow: hidden; background: var(--bg);
+  }
+  .chip.locked { border-color: var(--accent); }
+  .chip button {
+    border: 0; background: transparent; font: inherit; cursor: pointer;
+    padding: 2px 5px; color: var(--fg);
+  }
+  .chip button.die:hover { background: var(--border); }
+  .chip button.lock {
+    display: inline-flex; align-items: center; padding: 2px 4px; color: var(--muted);
+  }
+  .chip.locked button.lock { color: var(--accent); }
+  #history { display: flex; gap: 4px; flex: 1; overflow-x: auto; }
+  .thumb {
+    width: 34px; height: 34px; border: 1px solid var(--border); border-radius: 4px;
+    cursor: pointer; flex: 0 0 auto; background: #fff;
+  }
+  .thumb:hover { border-color: var(--accent); }
+  #footer {
+    position: sticky;
+    bottom: 0;
+    margin-top: auto;
+    background: var(--bg);
+    border-top: 1px solid var(--border);
+    padding: 10px 0 12px;
+  }
+  .actions { display: flex; gap: 8px; }
+  .actions button {
+    flex: 1; padding: 8px 0; border-radius: 6px; font: inherit; font-weight: 600;
+    cursor: pointer; border: 1px solid var(--border); background: var(--bg); color: var(--fg);
+  }
+  .actions button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  #meta { color: var(--muted); margin-top: 6px; text-align: center; }
+  .hide { display: none !important; }
+</style>
+</head>
+<body>
+  <div id="preview"></div>
+
+  <div class="row"><label>Style</label>
+    <div class="seg" id="style">
+      <button data-v="color" class="on">Colored</button>
+      <button data-v="glass">Glass</button>
+      <button data-v="bw">B&amp;W</button>
+    </div>
+  </div>
+  <div class="row" id="themeRow"><label>Theme</label><div id="themes"></div></div>
+  <div class="row" id="strategyRow"><label>Coloring</label>
+    <select id="colorStrategy">
+      <option value="byRing">By ring</option>
+      <option value="alternating">Alternating</option>
+      <option value="randomSymmetric">Random (symmetric)</option>
+    </select>
+  </div>
+  <div class="row"><label>Symmetry</label><input id="symmetry" type="range" min="6" max="32" step="1" value="12" /><span class="val" id="symmetryVal">12</span></div>
+  <div class="row"><label>Mode</label>
+    <div class="seg" id="rotation">
+      <button data-v="mirror" class="on">Mirror</button>
+      <button data-v="pinwheel">Pinwheel</button>
+    </div>
+  </div>
+  <div class="row"><label>Coverage</label>
+    <div class="seg" id="arc">
+      <button data-v="full" class="on">Full</button>
+      <button data-v="half">Half</button>
+      <button data-v="quarter">Quarter</button>
+    </div>
+  </div>
+  <div class="row"><label>Rings</label><input id="rings" type="range" min="3" max="10" step="1" value="6" /><span class="val" id="ringsVal">6</span></div>
+  <div class="row"><label>Reroll / lock</label><div id="ringChips"></div></div>
+  <div class="row"><label>Complexity</label>
+    <div class="seg" id="complexity">
+      <button data-v="low">Low</button>
+      <button data-v="medium" class="on">Medium</button>
+      <button data-v="high">High</button>
+    </div>
+  </div>
+  <div class="row"><label>Spacing</label>
+    <select id="spacing">
+      <option value="even">Even</option>
+      <option value="crescendo">Crescendo</option>
+      <option value="golden">Golden</option>
+    </select>
+  </div>
+  <div class="row"><label>Stroke</label><input id="strokeWidth" type="range" min="0" max="6" step="0.5" value="2" /><span class="val" id="strokeWidthVal">2</span></div>
+  <div class="row"><label>Size (px)</label><input id="diameter" type="number" min="100" max="4000" step="50" value="800" /></div>
+  <div class="row"><label>Seed</label><input id="seed" type="number" value="12345" /></div>
+
+  <div class="row hide" id="historyRow"><label>History</label><div id="history"></div></div>
+
+  <div id="footer">
+    <div class="actions">
+      <button id="shuffle">Shuffle</button>
+      <button id="insertNew" class="hide" title="Add a new mandala instead of updating the selected one">Insert new</button>
+      <button id="insert" class="primary">Insert into Figma</button>
+    </div>
+    <div id="meta"></div>
+  </div>
+
+<script>__UI_JS__</script>
+</body>
+</html>

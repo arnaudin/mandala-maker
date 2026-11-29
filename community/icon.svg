@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<rect width="128" height="128" fill="#12131a"/>
+<svg x="8" y="8" width="112" height="112" viewBox="-300 -300 600 600">
+  <g id="background">
+    <path id="background-00" d="M 288 0 A 288 288 0 1 1 -288 0 A 288 288 0 1 1 288 0 Z" fill="#3d1c42" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="ring-1">
+    <path id="medallion-00" d="M 61.97 0 A 61.97 61.97 0 1 1 -61.97 0 A 61.97 61.97 0 1 1 61.97 0 Z" fill="#e0637c" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="medallion-01" d="M 0 -17.31 C -9.38 -25.57 -16.63 -45.32 0 -57.01 C 16.63 -45.32 9.38 -25.57 0 -17.31 Z" fill="#7b2d5e" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="medallion-02" d="M 12.24 -12.24 C 11.44 -24.71 20.29 -43.81 40.31 -40.31 C 43.81 -20.29 24.71 -11.44 12.24 -12.24 Z" fill="#7b2d5e" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="medallion-03" d="M 17.31 0 C 25.57 -9.38 45.32 -16.63 57.01 0 C 45.32 16.63 25.57 9.38 17.31 0 Z" fill="#7b2d5e" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="medallion-04" d="M 12.24 12.24 C 24.71 11.44 43.81 20.29 40.31 40.31 C 20.29 43.81 11.44 24.71 12.24 12.24 Z" fill="#7b2d5e" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="medallion-05" d="M 0 17.31 C 9.38 25.57 16.63 45.32 0 57.01 C -16.63 45.32 -9.38 25.57 0 17.31 Z" fill="#7b2d5e" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="medallion-06" d="M -12.24 12.24 C -11.44 24.71 -20.29 43.81 -40.31 40.31 C -43.81 20.29 -24.71 11.44 -12.24 12.24 Z" fill="#7b2d5e" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="medallion-07" d="M -17.31 0 C -25.57 9.38 -45.32 16.63 -57.01 0 C -45.32 -16.63 -25.57 -9.38 -17.31 0 Z" fill="#7b2d5e" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="medallion-08" d="M -12.24 -12.24 C -24.71 -11.44 -43.81 -20.29 -40.31 -40.31 C -20.29 -43.81 -11.44 -24.71 -12.24 -12.24 Z" fill="#7b2d5e" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="medallion-09" d="M 19.23 0 A 19.23 19.23 0 1 1 -19.23 0 A 19.23 19.23 0 1 1 19.23 0 Z" fill="#f7c452" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="ring-2">
+    <path id="diamond-00" d="M 0 -73.1 L -34.91 -96.18 L 0 -131.55 L 34.91 -96.18 Z" fill="#e0637c" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="diamond-01" d="M 51.69 -51.69 L 43.33 -92.7 L 93.02 -93.02 L 92.7 -43.33 Z" fill="#e0637c" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="diamond-02" d="M 73.1 0 L 96.18 -34.91 L 131.55 0 L 96.18 34.91 Z" fill="#e0637c" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="diamond-03" d="M 51.69 51.69 L 92.7 43.33 L 93.02 93.02 L 43.33 92.7 Z" fill="#e0637c" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="diamond-04" d="M 0 73.1 L 34.91 96.18 L 0 131.55 L -34.91 96.18 Z" fill="#e0637c" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="diamond-05" d="M -51.69 51.69 L -43.33 92.7 L -93.02 93.02 L -92.7 43.33 Z" fill="#e0637c" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="diamond-06" d="M -73.1 0 L -96.18 34.91 L -131.55 0 L -96.18 -34.91 Z" fill="#e0637c" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="diamond-07" d="M -51.69 -51.69 L -92.7 -43.33 L -93.02 -93.02 L -43.33 -92.7 Z" fill="#e0637c" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="ring-3">
+    <path id="rounded-petal-00" d="M 1.53 -142.68 C 2.1 -195.28 22.65 -199.86 39.24 -197.27 C 55.56 -193.31 72.79 -181.22 53.18 -132.4 A 142.68 142.68 0 0 0 1.53 -142.68 Z" fill="#f4915e" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="rounded-petal-01" d="M 56.02 -131.23 C 76.67 -179.61 97.4 -175.98 111.74 -167.24 C 125.31 -157.33 136.6 -139.57 99.8 -101.97 A 142.68 142.68 0 0 0 56.02 -131.23 Z" fill="#f4915e" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="rounded-petal-02" d="M 101.97 -99.8 C 139.57 -136.6 157.33 -125.31 167.24 -111.74 C 175.98 -97.4 179.61 -76.67 131.23 -56.02 A 142.68 142.68 0 0 0 101.97 -99.8 Z" fill="#f4915e" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="rounded-petal-03" d="M 132.4 -53.18 C 181.22 -72.79 193.31 -55.56 197.27 -39.24 C 199.86 -22.65 195.28 -2.1 142.68 -1.53 A 142.68 142.68 0 0 0 132.4 -53.18 Z" fill="#f4915e" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="rounded-petal-04" d="M 142.68 1.53 C 195.28 2.1 199.86 22.65 197.27 39.24 C 193.31 55.56 181.22 72.79 132.4 53.18 A 142.68 142.68 0 0 0 142.68 1.53 Z" fill="#f4915e" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="rounded-petal-05" d="M 131.23 56.02 C 179.61 76.67 175.98 97.4 167.24 111.74 C 157.33 125.31 139.57 136.6 101.97 99.8 A 142.68 142.68 0 0 0 131.23 56.02 Z" fill="#f4915e" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="rounded-petal-06" d="M 99.8 101.97 C 136.6 139.57 125.31 157.33 111.74 167.24 C 97.4 175.98 76.67 179.61 56.02 131.23 A 142.68 142.68 0 0 0 99.8 101.97 Z" fill="#f4915e" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="rounded-petal-07" d="M 53.18 132.4 C 72.79 181.22 55.56 193.31 39.24 197.27 C 22.65 199.86 2.1 195.28 1.53 142.68 A 142.68 142.68 0 0 0 53.18 132.4 Z" fill="#f4915e" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="rounded-petal-08" d="M -1.53 142.68 C -2.1 195.28 -22.65 199.86 -39.24 197.27 C -55.56 193.31 -72.79 181.22 -53.18 132.4 A 142.68 142.68 0 0 0 -1.53 142.68 Z" fill="#f4915e" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="rounded-petal-09" d="M -56.02 131.23 C -76.67 179.61 -97.4 175.98 -111.74 167.24 C -125.31 157.33 -136.6 139.57 -99.8 101.97 A 142.68 142.68 0 0 0 -56.02 131.23 Z" fill="#f4915e" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="rounded-petal-10" d="M -101.97 99.8 C -139.57 136.6 -157.33 125.31 -167.24 111.74 C -175.98 97.4 -179.61 76.67 -131.23 56.02 A 142.68 142.68 0 0 0 -101.97 99.8 Z" fill="#f4915e" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="rounded-petal-11" d="M -132.4 53.18 C -181.22 72.79 -193.31 55.56 -197.27 39.24 C -199.86 22.65 -195.28 2.1 -142.68 1.53 A 142.68 142.68 0 0 0 -132.4 53.18 Z" fill="#f4915e" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="rounded-petal-12" d="M -142.68 -1.53 C -195.28 -2.1 -199.86 -22.65 -197.27 -39.24 C -193.31 -55.56 -181.22 -72.79 -132.4 -53.18 A 142.68 142.68 0 0 0 -142.68 -1.53 Z" fill="#f4915e" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="rounded-petal-13" d="M -131.23 -56.02 C -179.61 -76.67 -175.98 -97.4 -167.24 -111.74 C -157.33 -125.31 -139.57 -136.6 -101.97 -99.8 A 142.68 142.68 0 0 0 -131.23 -56.02 Z" fill="#f4915e" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="rounded-petal-14" d="M -99.8 -101.97 C -136.6 -139.57 -125.31 -157.33 -111.74 -167.24 C -97.4 -175.98 -76.67 -179.61 -56.02 -131.23 A 142.68 142.68 0 0 0 -99.8 -101.97 Z" fill="#f4915e" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="rounded-petal-15" d="M -53.18 -132.4 C -72.79 -181.22 -55.56 -193.31 -39.24 -197.27 C -22.65 -199.86 -2.1 -195.28 -1.53 -142.68 A 142.68 142.68 0 0 0 -53.18 -132.4 Z" fill="#f4915e" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="ring-4">
+    <path id="spike-00" d="M 8.16 -212.11 L 35.34 -268.4 L 47.02 -207 A 212.27 212.27 0 0 0 8.16 -212.11 Z" fill="#f7c452" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="spike-01" d="M 62.78 -202.77 L 103.6 -250.11 L 98.99 -187.77 A 212.27 212.27 0 0 0 62.78 -202.77 Z" fill="#f7c452" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="spike-02" d="M 113.12 -179.61 L 164.8 -214.78 L 144.22 -155.75 A 212.27 212.27 0 0 0 113.12 -179.61 Z" fill="#f7c452" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="spike-03" d="M 155.75 -144.22 L 214.78 -164.8 L 179.61 -113.12 A 212.27 212.27 0 0 0 155.75 -144.22 Z" fill="#f7c452" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="spike-04" d="M 187.77 -98.99 L 250.11 -103.6 L 202.77 -62.78 A 212.27 212.27 0 0 0 187.77 -98.99 Z" fill="#f7c452" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="spike-05" d="M 207 -47.02 L 268.4 -35.34 L 212.11 -8.16 A 212.27 212.27 0 0 0 207 -47.02 Z" fill="#f7c452" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="spike-06" d="M 212.11 8.16 L 268.4 35.34 L 207 47.02 A 212.27 212.27 0 0 0 212.11 8.16 Z" fill="#f7c452" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="spike-07" d="M 202.77 62.78 L 250.11 103.6 L 187.77 98.99 A 212.27 212.27 0 0 0 202.77 62.78 Z" fill="#f7c452" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="spike-08" d="M 179.61 113.12 L 214.78 164.8 L 155.75 144.22 A 212.27 212.27 0 0 0 179.61 113.12 Z" fill="#f7c452" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="spike-09" d="M 144.22 155.75 L 164.8 214.78 L 113.12 179.61 A 212.27 212.27 0 0 0 144.22 155.75 Z" fill="#f7c452" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="spike-10" d="M 98.99 187.77 L 103.6 250.11 L 62.78 202.77 A 212.27 212.27 0 0 0 98.99 187.77 Z" fill="#f7c452" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="spike-11" d="M 47.02 207 L 35.34 268.4 L 8.16 212.11 A 212.27 212.27 0 0 0 47.02 207 Z" fill="#f7c452" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="spike-12" d="M -8.16 212.11 L -35.34 268.4 L -47.02 207 A 212.27 212.27 0 0 0 -8.16 212.11 Z" fill="#f7c452" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="spike-13" d="M -62.78 202.77 L -103.6 250.11 L -98.99 187.77 A 212.27 212.27 0 0 0 -62.78 202.77 Z" fill="#f7c452" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="spike-14" d="M -113.12 179.61 L -164.8 214.78 L -144.22 155.75 A 212.27 212.27 0 0 0 -113.12 179.61 Z" fill="#f7c452" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="spike-15" d="M -155.75 144.22 L -214.78 164.8 L -179.61 113.12 A 212.27 212.27 0 0 0 -155.75 144.22 Z" fill="#f7c452" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="spike-16" d="M -187.77 98.99 L -250.11 103.6 L -202.77 62.78 A 212.27 212.27 0 0 0 -187.77 98.99 Z" fill="#f7c452" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="spike-17" d="M -207 47.02 L -268.4 35.34 L -212.11 8.16 A 212.27 212.27 0 0 0 -207 47.02 Z" fill="#f7c452" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="spike-18" d="M -212.11 -8.16 L -268.4 -35.34 L -207 -47.02 A 212.27 212.27 0 0 0 -212.11 -8.16 Z" fill="#f7c452" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="spike-19" d="M -202.77 -62.78 L -250.11 -103.6 L -187.77 -98.99 A 212.27 212.27 0 0 0 -202.77 -62.78 Z" fill="#f7c452" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="spike-20" d="M -179.61 -113.12 L -214.78 -164.8 L -155.75 -144.22 A 212.27 212.27 0 0 0 -179.61 -113.12 Z" fill="#f7c452" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="spike-21" d="M -144.22 -155.75 L -164.8 -214.78 L -113.12 -179.61 A 212.27 212.27 0 0 0 -144.22 -155.75 Z" fill="#f7c452" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="spike-22" d="M -98.99 -187.77 L -103.6 -250.11 L -62.78 -202.77 A 212.27 212.27 0 0 0 -98.99 -187.77 Z" fill="#f7c452" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="spike-23" d="M -47.02 -207 L -35.34 -268.4 L -8.16 -212.11 A 212.27 212.27 0 0 0 -47.02 -207 Z" fill="#f7c452" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="ring-5">
+    <path id="band-00" d="M 273 0 A 273 273 0 1 1 -273 0 A 273 273 0 1 1 273 0 Z M 285.72 0 A 285.72 285.72 0 1 0 -285.72 0 A 285.72 285.72 0 1 0 285.72 0 Z" fill="#e0637c" fill-rule="evenodd" stroke="#2a1230" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+
+</svg>
+</svg>

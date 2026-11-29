@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>Mandala inspect</title>
+<style>
+  body { margin: 0; padding: 10px; background: #fff; font: 12px system-ui; }
+  #info { margin-bottom: 6px; color: #555; }
+  img { display: block; }
+</style>
+</head>
+<body>
+<div id="info"></div>
+<div id="host"></div>
+<script src="../dist/core.iife.js"></script>
+<script>
+// Renders ONE mandala. Query params: seed, style, stroke, complexity, symmetry, rings, theme, size
+const q = new URLSearchParams(location.search);
+const { generate, DEFAULT_PARAMS } = MandalaCore;
+const params = {
+  ...DEFAULT_PARAMS,
+  seed: Number(q.get('seed') ?? 12345),
+  style: q.get('style') ?? 'bw',
+  strokeWidth: Number(q.get('stroke') ?? 2),
+  complexity: q.get('complexity') ?? 'medium',
+  symmetry: Number(q.get('symmetry') ?? 12),
+  rings: Number(q.get('rings') ?? 6),
+  themeId: q.get('theme') ?? 'peacock',
+  diameter: Number(q.get('size') ?? 820),
+  rotation: q.get('rotation') ?? 'mirror',
+  arc: q.get('arc') ?? 'full',
+};
+const res = generate(params);
+document.getElementById('info').textContent =
+  `seed ${params.seed} · ${params.style} · stroke ${params.strokeWidth} · ${params.complexity} · N=${params.symmetry} · ${res.cellCount} cells`;
+const img = new Image();
+img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(res.svg);
+img.width = params.diameter;
+img.height = params.diameter;
+document.getElementById('host').appendChild(img);
+</script>
+</body>
+</html>

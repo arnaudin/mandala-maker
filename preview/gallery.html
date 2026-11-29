@@ -1,0 +1,108 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>Mandala Maker — dev gallery</title>
+<style>
+  body { font: 13px/1.5 system-ui, sans-serif; margin: 0; padding: 20px; background: #f4f4f6; color: #222; }
+  h1 { font-size: 16px; margin: 0 0 4px; }
+  #checks { margin: 8px 0 16px; padding: 8px 12px; border-radius: 6px; font-weight: 600; }
+  #checks.pass { background: #d9f2df; color: #14683a; }
+  #checks.fail { background: #f8d7da; color: #842029; white-space: pre-wrap; }
+  #controls { margin-bottom: 16px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  #grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+  .card { background: #fff; border-radius: 10px; padding: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+  .card img { width: 100%; height: auto; display: block; border-radius: 6px; }
+  .card .cap { font-size: 11px; color: #666; margin-top: 6px; display: flex; justify-content: space-between; }
+  button, select { font: inherit; padding: 4px 10px; }
+</style>
+</head>
+<body>
+<h1>Mandala Maker — dev gallery</h1>
+<div id="checks">running checks…</div>
+<div id="controls">
+  <button id="reroll">🎲 Re-roll all</button>
+  <label>Complexity <select id="complexity">
+    <option value="low">low</option>
+    <option value="medium" selected>medium</option>
+    <option value="high">high</option>
+  </select></label>
+  <label>Symmetry <select id="symmetry">
+    <option>6</option><option>8</option><option selected>12</option><option>16</option><option>24</option>
+  </select></label>
+</div>
+<div id="grid"></div>
+
+<script src="../dist/core.iife.js"></script>
+<script>
+const { generate, DEFAULT_PARAMS, PALETTES } = MandalaCore;
+const grid = document.getElementById('grid');
+const checksEl = document.getElementById('checks');
+let baseSeed = 1000;
+
+function runChecks() {
+  const errors = [];
+  // Determinism: same seed twice ⇒ identical SVG
+  const p = { ...DEFAULT_PARAMS, seed: 424242 };
+  if (generate(p).svg !== generate(p).svg) errors.push('DETERMINISM: same seed produced different SVG');
+  // Closed paths + parseability + nonzero area for a spread of seeds/styles
+  for (let s = 0; s < 12; s++) {
+    for (const style of ['bw', 'color']) {
+      const res = generate({ ...DEFAULT_PARAMS, seed: 7000 + s * 137, style,
+        complexity: ['low','medium','high'][s % 3], symmetry: [6,8,12,16,24][s % 5] });
+      const doc = new DOMParser().parseFromString(res.svg, 'image/svg+xml');
+      if (doc.querySelector('parsererror')) { errors.push(`PARSE seed=${7000+s*137} ${style}`); continue; }
+      doc.querySelectorAll('path').forEach((path) => {
+        const d = path.getAttribute('d') || '';
+        if (!/Z\s*$/i.test(d)) errors.push(`OPEN PATH seed=${7000+s*137} ${style} id=${path.id}`);
+      });
+      // nonzero area: render offscreen and use getBBox per path
+      const host = document.createElement('div');
+      host.style.cssText = 'position:absolute;left:-99999px;top:0';
+      host.innerHTML = res.svg;
+      document.body.appendChild(host);
+      host.querySelectorAll('path').forEach((path) => {
+        const b = path.getBBox();
+        if (b.width < 0.01 || b.height < 0.01) errors.push(`ZERO AREA seed=${7000+s*137} ${style} id=${path.id}`);
+      });
+      host.remove();
+    }
+  }
+  if (errors.length === 0) {
+    checksEl.className = 'pass';
+    checksEl.textContent = '✓ all checks pass: deterministic, all paths closed, no zero-area cells (12 seeds × 2 styles)';
+  } else {
+    checksEl.className = 'fail';
+    checksEl.textContent = '✗ ' + errors.slice(0, 20).join('\n✗ ');
+  }
+}
+
+function renderGrid() {
+  grid.innerHTML = '';
+  const complexity = document.getElementById('complexity').value;
+  const symmetry = Number(document.getElementById('symmetry').value);
+  for (let i = 0; i < 20; i++) {
+    const style = i % 2 === 0 ? 'color' : 'bw';
+    const seed = baseSeed + i * 991;
+    const themeId = PALETTES[i % PALETTES.length].id;
+    const strategy = ['byRing', 'alternating', 'randomSymmetric'][i % 3];
+    const res = generate({ ...DEFAULT_PARAMS, seed, style, themeId, complexity, symmetry,
+      colorStrategy: strategy, diameter: 600 });
+    const card = document.createElement('div');
+    card.className = 'card';
+    const uri = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(res.svg);
+    card.innerHTML = `<img src="${uri}" width="600" height="600" alt="seed ${seed}">` +
+      `<div class="cap"><span>seed ${seed} · ${style === 'bw' ? 'B&W' : themeId + ' / ' + strategy}</span><span>${res.cellCount} cells</span></div>`;
+    grid.appendChild(card);
+  }
+}
+
+document.getElementById('reroll').onclick = () => { baseSeed = Math.floor(Math.random() * 1e6); renderGrid(); };
+document.getElementById('complexity').onchange = renderGrid;
+document.getElementById('symmetry').onchange = renderGrid;
+
+runChecks();
+renderGrid();
+</script>
+</body>
+</html>
