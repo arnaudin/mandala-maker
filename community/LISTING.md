@@ -120,7 +120,15 @@ The form's wording may vary; these are the facts to answer from:
 
 - **Publish to:** Community
 - **Publish as:** yourself (or your team)
-- **Support contact:** `https://github.com/arnaudin/mandala-maker/issues`
+- **Support contact:** an email address you're fine showing publicly. As of Dec 2026
+  Figma only accepts an email here, not a URL. Point people to
+  `https://github.com/arnaudin/mandala-maker/issues` in the description if you like.
+- **Testing video link (required, reviewers only):** a 1 to 2 minute screen recording in
+  Figma desktop: open the plugin, change a few controls, Shuffle, reroll one ring, Insert,
+  recolor a cell by hand, select the mandala, click **Edit mandala**, change a setting,
+  **Update selected** and show the recolor survived. No sign-in to show. Host it anywhere
+  a reviewer can open without an account (unlisted YouTube, Loom, or a Drive link set to
+  anyone with the link).
 - **Network access label:** confirm it shows *No access to network*
 - **Comments:** allow (recommended for a free plugin; it's where people post requests)
 
