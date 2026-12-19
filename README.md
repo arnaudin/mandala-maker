@@ -4,6 +4,7 @@
 
 **Generate editable vector mandalas in Figma.**
 
+[![Figma Community](https://img.shields.io/badge/Figma_Community-Install-0D99FF?logo=figma&logoColor=white)](https://www.figma.com/community/plugin/1715986213224969078)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Playground](https://img.shields.io/badge/Figma-Playground_file-A259FF?logo=figma&logoColor=white)](https://www.figma.com/design/fjh1pVqZ2JSvMMDPBRFVuy)
 
@@ -29,7 +30,9 @@ automated here.
 
 ## Install
 
-- **From the Figma Community:** coming soon.
+- **From the Figma Community:** [Mandala Maker](https://www.figma.com/community/plugin/1715986213224969078)
+  (in review with Figma; the link works once the listing is approved). Open it in any
+  design file and run it from the Plugins menu.
 - **Try it first:** duplicate the [Mandala Maker playground](https://www.figma.com/design/fjh1pVqZ2JSvMMDPBRFVuy).
 - **From source:** see [Development](#development).
 
@@ -58,9 +61,9 @@ automated here.
   mandala than replace the selected one. Selecting a mandala also loads its settings into
   the panel, the same as the *Edit mandala* relaunch button in the properties panel.
 
-> **Plugin id**: Figma issues the real id at publish; put it in `manifest.json` and never
-> change it after that. Plugin data and relaunch buttons are tied to the id, so frames
-> made with another id lose their stored settings and their **Edit mandala** button.
+> **Plugin id**: `1715986213224969078`, issued by Figma. **Never change it.** Plugin data and
+> relaunch buttons are tied to the id, so frames made with another id lose their stored
+> settings and their **Edit mandala** button.
 
 ## Development
 
