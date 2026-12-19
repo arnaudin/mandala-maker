@@ -1,6 +1,8 @@
 # Mandala Maker: Figma Community listing
 
-**Status:** ready to submit.
+**Status:** submitted Dec 18, 2026; in review with Figma. Plugin ID
+`1715986213224969078`; the listing will be at
+[figma.com/community/plugin/1715986213224969078](https://www.figma.com/community/plugin/1715986213224969078).
 
 Playground: [Mandala Maker playground](https://www.figma.com/design/fjh1pVqZ2JSvMMDPBRFVuy).
 
